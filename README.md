@@ -79,7 +79,7 @@ Four things I would not have guessed:
 git clone https://github.com/Shivrastogi004/pageproof.git
 cd pageproof
 pip install -e ".[build,dev]"
-python -m pageproof.download          # about 750 MB; add --no-writer for 160 MB and quotes only
+python -m pageproof.download          # the writer and proof models, about 690 MB; skip this to get quotes only
 python -m uvicorn pageproof.api:app   # then open http://localhost:8000
 ```
 

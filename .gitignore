@@ -4,7 +4,8 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 .vercel/
-models/
+models/llm/
+models/judge/
 *.part
 *.log
 .env
