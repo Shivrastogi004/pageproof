@@ -1,0 +1,5 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": { "api/index.py": { "memory": 2048, "maxDuration": 30, "excludeFiles": "{docs/**,public/**,tests/**,.venv/**,models/llm/**,models/judge/**,.git/**}" } },
+  "rewrites": [{ "source": "/api/:route", "destination": "/api/index.py?route=:route" }]
+}

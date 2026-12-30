@@ -1,0 +1,24 @@
+{"claim": "Data poisoning involves inserting or changing training data to affect how the model behaves.", "true": true}
+{"claim": "The AI Risk Management Framework is intended for voluntary use.", "true": true}
+{"claim": "Confabulation is when a generative AI system confidently presents false or erroneous content.", "true": true}
+{"claim": "The four functions of the AI RMF core are govern, map, measure and manage.", "true": true}
+{"claim": "Explainability refers to a representation of the mechanisms underlying an AI system's operation.", "true": true}
+{"claim": "Membership inference attacks try to determine whether a record was part of the training data.", "true": true}
+{"claim": "Trustworthy AI systems are valid and reliable, safe, secure and resilient.", "true": true}
+{"claim": "The six functions of the Cybersecurity Framework are Govern, Identify, Protect, Detect, Respond and Recover.", "true": true}
+{"claim": "Indirect prompt injection attacks work through resources that the attacker controls, such as web pages or documents.", "true": true}
+{"claim": "Three major categories of AI bias are systemic, statistical and computational, and human.", "true": true}
+{"claim": "Risk tolerance refers to an organization's readiness to bear risk in order to achieve its objectives.", "true": true}
+{"claim": "Backdoor poisoning attacks cause a model to misclassify samples that contain a particular trigger.", "true": true}
+{"claim": "The AI Risk Management Framework is mandatory for all companies.", "true": false}
+{"claim": "Data poisoning is caused by malware that corrupts files on a hard drive.", "true": false}
+{"claim": "Confabulation is when a user lies to a chatbot.", "true": false}
+{"claim": "The AI RMF core has six functions.", "true": false}
+{"claim": "The four functions of the AI RMF core are plan, build, test and deploy.", "true": false}
+{"claim": "Membership inference attacks let an attacker change the training data.", "true": false}
+{"claim": "The Cybersecurity Framework has four functions.", "true": false}
+{"claim": "Explainability and interpretability mean exactly the same thing.", "true": false}
+{"claim": "Indirect prompt injection requires the attacker to talk to the model directly.", "true": false}
+{"claim": "Bias in AI comes only from statistical problems in the data.", "true": false}
+{"claim": "Human oversight completely removes bias from AI systems.", "true": false}
+{"claim": "Differential privacy guarantees that a model can never be attacked in any way.", "true": false}

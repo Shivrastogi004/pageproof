@@ -1,0 +1,122 @@
+{
+ "questions": 40,
+ "unanswerable": 12,
+ "passages": 793,
+ "retrieval": {
+  "keywords only": {
+   "hit@1": 0.5,
+   "hit@3": 0.65,
+   "hit@4": 0.775,
+   "mrr": 0.615,
+   "ms": 1,
+   "missed": [
+    "How can hidden text on a website attack a chatbot that reads it?",
+    "How do attackers steal a copy of a model just by asking it questions?",
+    "What happens when people trust AI output too much?",
+    "What happens when models are trained on AI generated data?",
+    "How does the framework define risk?",
+    "Who can be harmed by AI systems?",
+    "Is following the AI risk framework mandatory?",
+    "How is AI risk different from normal software risk?",
+    "What does it mean for an AI system to be resilient?",
+    "What are the three main kinds of AI bias?",
+    "Can bias come from people and society, not just from data?",
+    "Why is it a problem to use whatever dataset is easiest to get?",
+    "What are the cybersecurity framework tiers?",
+    "What should an organization do right after a cyber attack is found?"
+   ]
+  },
+  "meaning only": {
+   "hit@1": 0.65,
+   "hit@3": 0.725,
+   "hit@4": 0.75,
+   "mrr": 0.715,
+   "ms": 26,
+   "missed": [
+    "How can hidden text on a website attack a chatbot that reads it?",
+    "Can an attacker find out if my data was used to train a model?",
+    "Does adding noise protect the privacy of people in training data?",
+    "What are the risks of using a pre-trained model downloaded from someone else?",
+    "Why do chatbots state false things so confidently?",
+    "What is a deepfake and why is it risky?",
+    "How might AI generated content break copyright?",
+    "What happens when people trust AI output too much?",
+    "What happens when models are trained on AI generated data?",
+    "Who can be harmed by AI systems?",
+    "Who is the secure generative AI development guide for?"
+   ]
+  },
+  "hybrid (used)": {
+   "hit@1": 0.6,
+   "hit@3": 0.775,
+   "hit@4": 0.8,
+   "mrr": 0.703,
+   "ms": 9,
+   "missed": [
+    "How can hidden text on a website attack a chatbot that reads it?",
+    "Can an attacker find out if my data was used to train a model?",
+    "Why do chatbots state false things so confidently?",
+    "What happens when people trust AI output too much?",
+    "What happens when models are trained on AI generated data?",
+    "How does the framework define risk?",
+    "Who can be harmed by AI systems?",
+    "Is following the AI risk framework mandatory?",
+    "Why is it a problem to use whatever dataset is easiest to get?"
+   ]
+  },
+  "hybrid, reranker votes": {
+   "hit@1": 0.625,
+   "hit@3": 0.775,
+   "hit@4": 0.825,
+   "mrr": 0.713,
+   "ms": 963,
+   "missed": [
+    "Can an attacker find out if my data was used to train a model?",
+    "What are the risks of using a pre-trained model downloaded from someone else?",
+    "How might AI generated content break copyright?",
+    "What happens when people trust AI output too much?",
+    "What happens when models are trained on AI generated data?",
+    "How does the framework define risk?",
+    "Who can be harmed by AI systems?",
+    "Is following the AI risk framework mandatory?",
+    "Why is it a problem to use whatever dataset is easiest to get?"
+   ]
+  },
+  "hybrid, reranker decides": {
+   "hit@1": 0.625,
+   "hit@3": 0.7,
+   "hit@4": 0.75,
+   "mrr": 0.709,
+   "ms": 1552,
+   "missed": [
+    "Can an attacker find out if my data was used to train a model?",
+    "Does adding noise protect the privacy of people in training data?",
+    "What are the risks of using a pre-trained model downloaded from someone else?",
+    "How might AI generated content break copyright?",
+    "What happens when people trust AI output too much?",
+    "What happens when models are trained on AI generated data?",
+    "How does the framework define risk?",
+    "Who can be harmed by AI systems?",
+    "Is following the AI risk framework mandatory?",
+    "Can bias come from people and society, not just from data?",
+    "Why is it a problem to use whatever dataset is easiest to get?",
+    "Who is the secure generative AI development guide for?"
+   ]
+  }
+ },
+ "refusal": {
+  "answers what it should": "40/40",
+  "refuses what it should": "12/12",
+  "lowest good score": -4.14,
+  "highest bad score": -6.4
+ },
+ "checking": {
+  "true claims kept": "10/12",
+  "false claims caught": "11/12",
+  "wrong": [
+   "The six functions of the Cybersecurity Framework are Govern, Identify, Protect, Detect, Respond and Recover.",
+   "Indirect prompt injection attacks work through resources that the attacker controls, such as web pages or documents.",
+   "Membership inference attacks let an attacker change the training data."
+  ]
+ }
+}

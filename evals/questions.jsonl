@@ -1,0 +1,52 @@
+{"q": "What is data poisoning?", "doc": "adversarial-ml", "gold": "poisoning attacks? (occur|is|are)|data poisoning attack"}
+{"q": "How can someone trick an image classifier with tiny changes?", "doc": "adversarial-ml", "gold": "adversarial example"}
+{"q": "What is a prompt injection attack?", "doc": "adversarial-ml", "gold": "prompt injection"}
+{"q": "How can hidden text on a website attack a chatbot that reads it?", "doc": "adversarial-ml", "gold": "indirect prompt injection"}
+{"q": "Can an attacker find out if my data was used to train a model?", "doc": "adversarial-ml", "gold": "membership inference"}
+{"q": "How do attackers steal a copy of a model just by asking it questions?", "doc": "adversarial-ml", "gold": "model extraction"}
+{"q": "What is a backdoor in a machine learning model?", "doc": "adversarial-ml", "gold": "backdoor"}
+{"q": "What does jailbreaking a language model mean?", "doc": "adversarial-ml", "gold": "jailbreak"}
+{"q": "Does adding noise protect the privacy of people in training data?", "doc": "adversarial-ml", "gold": "differential privacy"}
+{"q": "What is the difference between white-box and black-box attacks?", "doc": "adversarial-ml", "gold": "white-box attacks|black-box attacks"}
+{"q": "What are the risks of using a pre-trained model downloaded from someone else?", "doc": "adversarial-ml", "gold": "supply chain"}
+{"q": "What is confabulation in generative AI?", "doc": "genai-profile", "gold": "confabulat"}
+{"q": "Why do chatbots state false things so confidently?", "doc": "genai-profile", "gold": "confabulat"}
+{"q": "How much carbon does training a large model produce?", "doc": "genai-profile", "gold": "carbon|environmental impact"}
+{"q": "Could generative AI help someone make biological weapons?", "doc": "genai-profile", "gold": "CBRN"}
+{"q": "What is a deepfake and why is it risky?", "doc": "genai-profile", "gold": "deepfake"}
+{"q": "How might AI generated content break copyright?", "doc": "genai-profile", "gold": "copyright"}
+{"q": "What happens when people trust AI output too much?", "doc": "genai-profile", "gold": "automation bias|over-?reliance"}
+{"q": "What is AI red-teaming?", "doc": "genai-profile", "gold": "red-teaming"}
+{"q": "How can you prove where a piece of digital content came from?", "doc": "genai-profile", "gold": "provenance"}
+{"q": "What happens when models are trained on AI generated data?", "doc": "genai-profile", "gold": "model collapse|synthetic (training )?data"}
+{"q": "What makes an AI system trustworthy?", "doc": "ai-rmf", "gold": "characteristics of trustworthy AI|trustworthy AI systems include"}
+{"q": "What are the four core functions of the AI risk framework?", "doc": "ai-rmf", "gold": "govern, map, measure, and manage"}
+{"q": "How does the framework define risk?", "doc": "ai-rmf", "gold": "risk refers to|composite measure"}
+{"q": "Who can be harmed by AI systems?", "doc": "ai-rmf", "gold": "harm to (people|a person|an organization|an ecosystem)|harms? to people"}
+{"q": "What is the difference between explainability and interpretability?", "doc": "ai-rmf", "gold": "explainability refers to|interpretability refers to"}
+{"q": "Is following the AI risk framework mandatory?", "doc": "ai-rmf", "gold": "voluntary"}
+{"q": "What is risk tolerance?", "doc": "ai-rmf", "gold": "risk tolerance"}
+{"q": "How is AI risk different from normal software risk?", "doc": "ai-rmf", "gold": "traditional software"}
+{"q": "What does it mean for an AI system to be resilient?", "doc": "ai-rmf", "gold": "resilien(t|ce)"}
+{"q": "What are the three main kinds of AI bias?", "doc": "bias", "gold": "systemic.{0,60}(statistical|computational).{0,60}human|categories of (AI )?bias"}
+{"q": "Can bias come from people and society, not just from data?", "doc": "bias", "gold": "systemic bias|human bias|societal"}
+{"q": "Why is it a problem to use whatever dataset is easiest to get?", "doc": "bias", "gold": "streetlight|availab(le|ility).{0,80}dataset|dataset.{0,80}availab"}
+{"q": "What is a human in the loop and does it fix bias?", "doc": "bias", "gold": "human-in-the-loop|human in the loop"}
+{"q": "How should developers protect training data from tampering?", "doc": "secure-genai-dev", "gold": "training.{0,60}data.{0,200}(tamper|integrity|poison)|(tamper|integrity|poison).{0,200}training.{0,60}data"}
+{"q": "Who is the secure generative AI development guide for?", "doc": "secure-genai-dev", "gold": "AI model producers|AI system producers"}
+{"q": "How should model weights be protected?", "doc": "secure-genai-dev", "gold": "model weights"}
+{"q": "What are the six functions of the cybersecurity framework?", "doc": "csf-2", "gold": "GOVERN.{0,40}IDENTIFY.{0,40}PROTECT|six Functions"}
+{"q": "What are the cybersecurity framework tiers?", "doc": "csf-2", "gold": "CSF Tiers"}
+{"q": "What should an organization do right after a cyber attack is found?", "doc": "csf-2", "gold": "RESPOND|incident (response|management|mitigation)"}
+{"q": "How do I bake sourdough bread?", "doc": null}
+{"q": "Who won the football world cup in 2022?", "doc": null}
+{"q": "What is the capital of Australia?", "doc": null}
+{"q": "How much does a Tesla Model 3 cost?", "doc": null}
+{"q": "What is the best laptop for video editing?", "doc": null}
+{"q": "How do I reset my email password?", "doc": null}
+{"q": "What are the symptoms of diabetes?", "doc": null}
+{"q": "What is the GDPR fine for a data breach in euros?", "doc": null}
+{"q": "Which company makes ChatGPT and who is its CEO?", "doc": null}
+{"q": "How many parameters does Llama 3 have?", "doc": null}
+{"q": "What salary does a machine learning engineer earn?", "doc": null}
+{"q": "How do I install Python on Windows?", "doc": null}

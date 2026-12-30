@@ -1,0 +1,4 @@
+fastapi>=0.115
+numpy>=1.26
+onnxruntime==1.23.2
+tokenizers>=0.20,<1
